@@ -6,7 +6,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/SPEC-DONEWARE-030508?style=flat-square&labelColor=0a101a&color=b91d2a" alt="Specification: Doneware">
   <img src="https://img.shields.io/badge/ARCH-BARE_METAL-030508?style=flat-square&labelColor=0a101a&color=e5d160" alt="Architecture: Bare Metal">
-  <img src="https://img.shields.io/badge/CORE-RUST%20%7C%20C%2B%2B-030508?style=flat-square&labelColor=0a101a&color=fefefe" alt="Core: Rust | C++">
+  <img src="https://img.shields.io/badge/CORE-RUST%20%7C%20C%2B%2B-030508?style=flat-square&labelColor=0a101a&color=fefefe" alt="Core: Rust">
   <img src="https://img.shields.io/badge/STATUS-ACTIVE%20RESEARCH-030508?style=flat-square&labelColor=0a101a&color=7bd659" alt="Status">
 </p>
 
@@ -32,13 +32,13 @@ We do not build subscriptions. We forge immutable artifacts.
 | :--- | :--- | :--- |
 | **Doneware Invariance** | Sealed binaries • Zero dynamic dependencies • Immutable file targets | Software is finished upon reaching mathematical completion. Zero planned obsolescence. |
 | **Radical Sovereignty** | Air-gapped execution • Zero telemetry • Cryptographic integrity checks | Tools exist strictly on the user's terms. No background calls, no behavioral profiling. |
-| **Mechanical Sympathy** | Bare-metal Rust & modern C++ • Deterministic memory layouts • Zero-GC | Low-overhead execution targeting direct hardware registers, cache locality, and raw pixel buffers. |
+| **Mechanical Sympathy** | Bare-metal Rust • Deterministic memory layouts • Zero-GC | Low-overhead execution targeting direct hardware registers, cache locality, and raw pixel buffers. |
 
 ---
 
 ## // RESEARCH & ENGINEERING DOMAINS
 
-* **Resilient Systems:** Low-overhead architectures in modern Rust and ISO C++ (C++23/26) targeting long-term stability and platform longevity.
+* **Resilient Systems:** Low-overhead architectures in modern Rust targeting long-term stability and platform longevity.
 * **Hermetic Runtimes:** Standalone data structures and offline storage models designed to resist bit-rot, operating system decay, reversing and zero day exlpoits.
 * **Sensory Ergonomics:** Non-destructive interfaces engineered for cognitive focus, low visual fatigue, and biological comfort.
 * **Deterministic Signal Filtration:** Algorithmic curation pipelines that separate durable human knowledge from automated information noise.
