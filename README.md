@@ -49,7 +49,7 @@ We do not build subscriptions. We forge immutable artifacts.
 
 | Artifact | Version | License | Architecture | Links |
 | :--- | :---: | :---: | :--- | :--- |
-| **THE RADIANT** | `v0.1.0` | `AGPL-3.0` | Pure-integer planetary dynamical observatory (`17` equations, `0` floats, `0` GPU, `0` LLM, 5-target static Pentarchy) | [Repository](https://github.com/ENMEICORP/The-Radiant) · [Release](https://github.com/ENMEICORP/The-Radiant/releases/tag/v0.1.0) · [Paper PDF](https://github.com/ENMEICORP/The-Radiant/blob/master/docs/paper/the_radiant_v010.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24924998) |
+| **The Radiant** | `v0.1.0` | `AGPL-3.0` | Pure-integer planetary dynamical observatory (`17` equations, `0` floats, `0` GPU, `0` LLM, 5-target static Pentarchy) | [Repository](https://github.com/ENMEICORP/The-Radiant) · [Release](https://github.com/ENMEICORP/The-Radiant/releases/tag/v0.1.0) · [Paper PDF](https://github.com/ENMEICORP/The-Radiant/blob/master/docs/paper/the_radiant_v010.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24924998) |
 | **The Scribe** | `v0.1.0` | `MIT` | Zero-dependency bare-metal A4 & LaTeX scriptorium, Hybrid PDF/A-3b, `8 GiB` in-executable vault (5-target static Pentarchy) | [Repository](https://github.com/ENMEICORP/The-Scribe) · [Release](https://github.com/ENMEICORP/The-Scribe/releases/tag/v0.1.0) |
 | **The Black Forest** | `v0.1.0` | `GPL-3.0` | Air-gapped offline encyclopedia, pure-CPU software rasterizer, `Argon2id + ChaCha20-Poly1305 + RS(255,223)` in-memory vault (5-target static Pentarchy) | [Repository](https://github.com/ENMEICORP/The-Black-Forest) · [Release](https://github.com/ENMEICORP/The-Black-Forest/releases/tag/v0.1.0) |
 
